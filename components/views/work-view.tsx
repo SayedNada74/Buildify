@@ -31,7 +31,9 @@ export function WorkView() {
   const filteredProjects = useMemo(() => {
     if (activeFilter === "all") return publicProjects;
     if (activeFilter === "ecommerce")
-      return publicProjects.filter((p) => p.id === "grand-cafe" || p.category.toLowerCase().includes("commerce"));
+      return publicProjects.filter(
+        (p) => p.id === "grand-cafe" || p.id === "dblkk-eg" || p.category.toLowerCase().includes("commerce") || p.category.toLowerCase().includes("brand")
+      );
     if (activeFilter === "portfolios")
       return publicProjects.filter((p) => p.id.includes("portfolio") || p.category.toLowerCase().includes("portfolio"));
     if (activeFilter === "platforms")

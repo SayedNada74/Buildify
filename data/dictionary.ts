@@ -308,6 +308,11 @@ export const dictionary: Record<Language, DictionaryContent> = {
           category: "E-Commerce & Digital Menu Experience",
           summary: "An interactive digital ordering system and dynamic menu application crafted for a luxury café, featuring fluid animations and tactile product presentation.",
         },
+        "dblkk-eg": {
+          title: "DBLKK — Built to Move",
+          category: "E-Commerce & Streetwear Brand",
+          summary: "A high-performance e-commerce platform and lifestyle community hub engineered for a luxury Egyptian sportswear brand, featuring fluid interactions, drop timers, and bespoke apparel showcases.",
+        },
         "ziko-portfolio": {
           title: "Ziko Portfolio",
           category: "Interactive Creative Developer Portfolio",
@@ -569,6 +574,11 @@ export const dictionary: Record<Language, DictionaryContent> = {
           title: "Grand Cafe Platform",
           category: "تجارة إلكترونية ومنيو تفاعلي",
           summary: "نظام طلب رقمي تفاعلي وتطبيق قائمة طعام ديناميكي لكافيه فاخر مع حركات سلسة وعرض جذاب للمنتجات.",
+        },
+        "dblkk-eg": {
+          title: "DBLKK — Built to Move",
+          category: "متجر إلكتروني وبراند ملابس رياضية",
+          summary: "منصة تجارة إلكترونية متطورة ومجتمع رياضي لبراند ملابس ستريتوير مصرية فاخرة، بتصميم ديناميكي وتجربة تسوق سلسة وحجز فعاليات الجري.",
         },
         "ziko-portfolio": {
           title: "Ziko Portfolio",

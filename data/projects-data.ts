@@ -62,6 +62,38 @@ export const projectsData: Project[] = [
     },
   },
   {
+    id: "dblkk-eg",
+    slug: "dblkk-eg",
+    title: "DBLKK — Built to Move",
+    subtitle: "Premium Egyptian Streetwear & Athletic Platform",
+    category: "E-Commerce & Streetwear Brand",
+    client: "DBLKK",
+    year: "October 2026",
+    summary:
+      "A high-performance e-commerce platform and lifestyle community hub engineered for a luxury Egyptian sportswear brand, featuring fluid interactions, drop timers, and bespoke apparel showcases.",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion", "Lenis Scroll", "REST APIs"],
+    techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion", "Lenis Scroll"],
+    coverImage: "/images/projects/dblkk-eg.png",
+    liveUrl: "https://dblkk-eg.vercel.app/",
+    featured: false,
+    draft: false,
+    contentNeeded: false,
+    caseStudy: {
+      overview:
+        "DBLKK required a cutting-edge digital platform to bridge athletic discipline and modern Egyptian streetwear, featuring a direct-to-consumer store and community run pass engine.",
+      challenge:
+        "Building a luxury, dark-aesthetic e-commerce experience with sub-second page transitions, dynamic inventory drops, and localized community event RSVP systems.",
+      approach:
+        "Crafted a mobile-first interface engineered with responsive grid systems, tactile typography, fluid Lenis scroll dynamics, and high-conversion product showcases.",
+      deliverables: [
+        { title: "E-Commerce & Drop Architecture", description: "Seamless catalog and drop-release framework." },
+        { title: "Athletic Community RSVP", description: "Integrated event registration for Four Fridays run club." },
+        { title: "Bespoke Brand Identity UI", description: "High-contrast dark-mode design system with micro-interactions." },
+      ],
+      liveUrl: "https://dblkk-eg.vercel.app/",
+    },
+  },
+  {
     id: "ziko-portfolio",
     slug: "ziko-portfolio",
     title: "Ziko Portfolio",

@@ -32,3 +32,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# marketing, social media & non-website design assets
+/Buildify Instagram Post/
+/Buildify Post Idea/
+/الصور/
+/الفيديوهات اللي نزلتها/
+/زي دول/
+/ممكن يبقو البوست الجاي انستجرام/
+/بوست الاعلان.jpeg
+/اول بوست انستجرام.png
+/بروجكتات/
+
+# internal documentation & reports
+/PHASE_1_FOUNDATION.md
+/PHASE_2_CORE_EXPERIENCE.md
+/BUILDIFY_WEBSITE_BLUEPRINT.md
+/BUILDIFY_FINAL_IMPLEMENTATION_REPORT.md

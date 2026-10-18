@@ -146,6 +146,20 @@ const TECH_DEFINITIONS: Record<string, TechMeta> = {
       </svg>
     ),
   },
+  nextjs: {
+    name: "Next.js",
+    renderIcon: (className = "w-3.5 h-3.5") => (
+      <svg className={className} viewBox="0 0 180 180" fill="none">
+        <circle cx="90" cy="90" r="88" fill="currentColor" className="text-slate-950 dark:text-white" />
+        <path
+          d="M149.508 157.52L69.142 54H54V125.97H66.1136V69.3836L139.999 164.845C143.333 162.614 146.509 160.165 149.508 157.52Z"
+          fill="currentColor"
+          className="text-white dark:text-slate-950"
+        />
+        <rect x="115" y="54" width="12" height="72" fill="currentColor" className="text-white dark:text-slate-950" />
+      </svg>
+    ),
+  },
 };
 
 export function TechBadge({ techKey }: { techKey: string }) {
@@ -155,6 +169,7 @@ export function TechBadge({ techKey }: { techKey: string }) {
   const matchEntry = Object.entries(TECH_DEFINITIONS).find(([key]) => {
     if (key === clean) return true;
     if (clean.includes(key) || key.includes(clean)) return true;
+    if (key === "nextjs" && (clean.includes("next") || clean.includes("nextjs"))) return true;
     if (key === "threejs" && (clean.includes("three") || clean.includes("webgl"))) return true;
     if (key === "lenisscroll" && clean.includes("lenis")) return true;
     if (key === "cssmodules" && (clean.includes("css") || clean.includes("module"))) return true;
