@@ -313,10 +313,15 @@ export const dictionary: Record<Language, DictionaryContent> = {
           category: "E-Commerce & Streetwear Brand",
           summary: "A high-performance e-commerce platform and lifestyle community hub engineered for a luxury Egyptian sportswear brand, featuring fluid interactions, drop timers, and bespoke apparel showcases.",
         },
-        "ziko-portfolio": {
-          title: "Ziko Portfolio",
-          category: "Interactive Creative Developer Portfolio",
-          summary: "A bespoke portfolio experience highlighting smooth scroll physics, custom typography, and dynamic WebGL shaders.",
+        "dr-rasha-pharmacy": {
+          title: "Dr. Rasha Al-Hakim Pharmacy",
+          category: "Medical E-Commerce & Pharmacy Platform",
+          summary: "A 24/7 Arabic digital pharmacy and e-commerce storefront featuring prescription photo upload, brand-based shopping, instant category filtering, interactive shopping cart, and direct WhatsApp pharmacist consultations.",
+        },
+        "zakaria-yahia-portfolio": {
+          title: "Zakaria Yahia Portfolio",
+          category: "Visual Creator & Photographer Portfolio",
+          summary: "A bilingual (Arabic/English) editorial portfolio for Egyptian mobile street photographer and video journalist Zakaria Yahia, featuring interactive photo tours, short documentary reels, dark/light themes, and commission booking.",
         },
         "sayed-nada-portfolio": {
           title: "Sayed Nada Portfolio",
@@ -580,10 +585,15 @@ export const dictionary: Record<Language, DictionaryContent> = {
           category: "متجر إلكتروني وبراند ملابس رياضية",
           summary: "منصة تجارة إلكترونية متطورة ومجتمع رياضي لبراند ملابس ستريتوير مصرية فاخرة، بتصميم ديناميكي وتجربة تسوق سلسة وحجز فعاليات الجري.",
         },
-        "ziko-portfolio": {
-          title: "Ziko Portfolio",
-          category: "بورتفوليو مطور إبداعي تفاعلي",
-          summary: "تجربة بورتفوليو مخصصة تبرز فيزياء التمرير الناعم والتايبوجرافي المخصص وشيدرز WebGL تفاعلية.",
+        "dr-rasha-pharmacy": {
+          title: "صيدلية د/ رشا الحكيم",
+          category: "متجر إلكتروني ومنصة صيدلية رقمية",
+          summary: "منصة صيدلية رقمية ومتجر إلكتروني متكامل على مدار 24 ساعة، يتيح رفع صورة الروشتة، التسوق بالماركة والأقسام، سلة مشتريات تفاعلية، واستشارة صيدلانية فورية عبر واتساب.",
+        },
+        "zakaria-yahia-portfolio": {
+          title: "بورتفوليو زكريا يحيى",
+          category: "بورتفوليو مصور وصانع محتوى بصري",
+          summary: "بورتفوليو تحريري ثنائي اللغة (عربي/إنجليزي) لمصور الشارع والموبايل والصحفي زكريا يحيى، يضم معارض صور تفاعلية، أفلام وثائقية قصيرة، وضع ليلي/نهاري، وحجز مشاريع التصوير.",
         },
         "sayed-nada-portfolio": {
           title: "Sayed Nada Portfolio",

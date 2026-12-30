@@ -6,8 +6,9 @@ import { useLanguage } from "@/providers/language-provider";
 
 const clients = [
   { name: "Grand Café", image: "/images/clients/Logo.webp" },
+  { name: "Dr. Rasha Pharmacy", image: "/images/clients/Buildify Logo.jpeg" },
   { name: "Buildify", image: "/images/clients/Buildify Logo.jpeg" },
-  { name: "Ziko Portfolio", image: "/images/clients/Logo.webp" },
+  { name: "Zakaria Yahia", image: "/images/clients/Logo.webp" },
   { name: "SU IT Guide", image: "/images/clients/Buildify Logo.jpeg" },
   { name: "Sayed Nada", image: "/images/clients/Logo.webp" },
   { name: "Studio", image: "/images/clients/Buildify Logo.jpeg" },

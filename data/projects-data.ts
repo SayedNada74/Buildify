@@ -62,6 +62,36 @@ export const projectsData: Project[] = [
     },
   },
   {
+    id: "dr-rasha-pharmacy",
+    slug: "dr-rasha-pharmacy",
+    title: "Dr. Rasha Al-Hakim Pharmacy",
+    subtitle: "24/7 Digital Pharmacy & E-Commerce Storefront",
+    category: "Medical E-Commerce & Pharmacy Platform",
+    client: "Dr. Rasha Al-Hakim Pharmacy",
+    year: "December 2026",
+    summary:
+      "A 24/7 Arabic digital pharmacy and e-commerce storefront featuring prescription photo upload, brand-based shopping, instant category filtering, interactive shopping cart, and direct WhatsApp pharmacist consultations.",
+    tags: ["Responsive UI", "E-Commerce Cart", "Prescription Upload", "WhatsApp Integration"],
+    techStack: ["Responsive UI", "E-Commerce Cart", "Prescription Upload", "WhatsApp Integration"],
+    coverImage: "/images/projects/dr-rasha-pharmacy.jpg",
+    featured: false,
+    draft: false,
+    contentNeeded: false,
+    caseStudy: {
+      overview:
+        "Dr. Rasha Al-Hakim Pharmacy needed a modern, trustworthy Arabic-first online storefront enabling patients to order medications, skincare, and cosmetics 24/7 or upload prescriptions directly for pharmacist review.",
+      challenge:
+        "Making medical product discovery, brand filtering, shopping cart checkout, and prescription uploads effortless for everyday customers on mobile and desktop.",
+      approach:
+        "Designed a clean healthcare UI with instant category & brand filters, a 4-step prescription upload flow, slide-over cart drawer, and one-tap WhatsApp & phone consultation actions.",
+      deliverables: [
+        { title: "Online Pharmacy Storefront", description: "Searchable catalog with brand & category filtering and shopping cart." },
+        { title: "Prescription Upload Flow", description: "4-step guided flow to snap and submit prescriptions for pharmacist review." },
+        { title: "24/7 Consultation Channels", description: "Direct WhatsApp and hotline integration for instant medical support." },
+      ],
+    },
+  },
+  {
     id: "dblkk-eg",
     slug: "dblkk-eg",
     title: "DBLKK — Built to Move",
@@ -94,31 +124,35 @@ export const projectsData: Project[] = [
     },
   },
   {
-    id: "ziko-portfolio",
-    slug: "ziko-portfolio",
-    title: "Ziko Portfolio",
-    subtitle: "Interactive Creative Developer Portfolio",
-    category: "Creative Developer Portfolio",
-    client: "Ziko",
-    year: "May 2026",
+    id: "zakaria-yahia-portfolio",
+    slug: "zakaria-yahia-portfolio",
+    title: "Zakaria Yahia Portfolio",
+    subtitle: "Mobile Street Photographer & Visual Storyteller",
+    category: "Visual Creator & Photographer Portfolio",
+    client: "Zakaria Yahia",
+    year: "December 2026",
     summary:
-      "A bespoke portfolio experience highlighting smooth scroll physics, custom typography, and dynamic WebGL shaders.",
-    tags: ["React", "Three.js", "Lenis Scroll", "Tailwind CSS"],
-    techStack: ["React", "Three.js", "Lenis Scroll", "Tailwind CSS"],
-    coverImage: "/images/projects/ziko-portfolio.png",
-    liveUrl: "https://ziko-portfolio-seven.vercel.app/",
+      "A bilingual (Arabic/English) editorial portfolio for Egyptian mobile street photographer and video journalist Zakaria Yahia, featuring interactive photo tours, short documentary reels, dark/light themes, and commission booking.",
+    tags: ["Responsive UI", "E-Commerce Cart", "Prescription Upload", "WhatsApp Integration"],
+    techStack: ["Responsive UI", "E-Commerce Cart", "Prescription Upload", "WhatsApp Integration"],
+    coverImage: "/images/projects/zakaria-yahia-portfolio.png",
+    liveUrl: "https://zakaria-yahia-protfolio.vercel.app/",
     featured: false,
     draft: false,
     contentNeeded: false,
     caseStudy: {
-      overview: "A sleek personal showcase designed to highlight digital projects and technical capabilities.",
-      challenge: "Building a lightweight, high-impact personal site.",
-      approach: "Utilized modern responsive cards, rich typography, and seamless link actions.",
+      overview:
+        "An editorial digital showcase engineered for Zakaria Yahia to present street photography series, smartphone camera field tests (OPPO, vivo, realme), cinema reels, and press awards.",
+      challenge:
+        "Organizing high-resolution visual series, multi-frame carousels, and embedded documentary reels into a fast, responsive, bilingual experience.",
+      approach:
+        "Built a custom editorial grid with instant Arabic/English switching, dark/light mode support, interactive project galleries, and streamlined commission contact channels.",
       deliverables: [
-        { title: "Showcase Design", description: "Clean aesthetic for project presentation." },
-        { title: "Live Link Integration", description: "Direct deployment access for client visitors." },
+        { title: "Editorial Gallery System", description: "Interactive multi-frame shoots, tours, and award showcases." },
+        { title: "Cinema & Press Reels", description: "Dedicated showcase for short documentaries and video journalism." },
+        { title: "Bilingual & Theme Architecture", description: "Seamless Arabic/English localization with dark and light modes." },
       ],
-      liveUrl: "https://ziko-portfolio-seven.vercel.app/",
+      liveUrl: "https://zakaria-yahia-protfolio.vercel.app/",
     },
   },
   {

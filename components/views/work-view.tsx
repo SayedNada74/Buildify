@@ -14,7 +14,7 @@ import { motion, AnimatePresence } from "framer-motion";
 type FilterType = "all" | "platforms" | "ecommerce" | "portfolios";
 
 export function WorkView() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const publicProjects = getPublicProjects();
   const [activeFilter, setActiveFilter] = useState<FilterType>("all");
 
@@ -99,7 +99,57 @@ export function WorkView() {
                 const projectTitle = t.work.projects?.[project.id]?.title || project.title;
                 const projectCategory = t.work.projects?.[project.id]?.category || project.category;
                 const projectSummary = t.work.projects?.[project.id]?.summary || project.summary;
+                const hasLiveUrl = Boolean(project.liveUrl);
                 const cleanDomain = project.liveUrl?.replace(/^https?:\/\//, "").replace(/\/$/, "");
+                const frameClasses =
+                  "block relative bg-[#060D17] border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden select-none group/cardimg shadow-card transition-all duration-500 group-hover:shadow-glow group-hover:-translate-y-1 mb-6";
+
+                const frameContent = (
+                  <>
+                    {/* Browser Frame Header */}
+                    <div className="h-10 bg-slate-100/90 dark:bg-[#071324] border-b border-slate-200 dark:border-slate-800 flex items-center px-4 gap-2">
+                      <div className="flex gap-1.5">
+                        <div className="w-2.5 h-2.5 rounded-full bg-red-500/80" />
+                        <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
+                        <div className="w-2.5 h-2.5 rounded-full bg-green-500/80" />
+                      </div>
+
+                      <div className="flex-1 text-center">
+                        <div className="inline-flex items-center gap-1.5 px-3 py-0.5 bg-white dark:bg-slate-900 rounded-full text-[10px] font-semibold text-slate-700 dark:text-slate-300 border border-slate-200/80 dark:border-slate-700/60 truncate max-w-[180px] sm:max-w-[260px]">
+                          <span className={`w-1.5 h-1.5 rounded-full ${hasLiveUrl ? "bg-green-500 animate-pulse" : "bg-brand-teal"}`} />
+                          <span>{cleanDomain || (lang === "ar" ? "معاينة التصميم" : "UI Showcase")}</span>
+                        </div>
+                      </div>
+
+                      {hasLiveUrl && (
+                        <div className="flex items-center gap-1 text-[10px] font-mono font-bold text-teal-700 dark:text-brand-teal bg-teal-50 dark:bg-brand-teal/10 px-2 py-0.5 rounded border border-teal-200 dark:border-brand-teal/20">
+                          <ArrowUpRight className="w-3 h-3" />
+                        </div>
+                      )}
+                    </div>
+
+                    {/* Browser Body / Image (Aspect 21:10 prevents edge cropping!) */}
+                    <div className="relative w-full aspect-[21/10] overflow-hidden bg-[#060D17] flex items-center justify-center">
+                      <Image
+                        src={project.coverImage}
+                        alt={`${projectTitle} Showcase`}
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 50vw"
+                        priority={index < 2}
+                        className="object-contain transition-transform duration-500 ease-out group-hover/cardimg:scale-[1.02]"
+                        unoptimized
+                      />
+
+                      {/* Corner Floating Live Badge */}
+                      <div className="absolute top-3 right-3 pointer-events-none">
+                        <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200/90 dark:border-slate-700/80 text-slate-900 dark:text-slate-100 font-bold text-[11px] shadow-subtle group-hover/cardimg:border-brand-teal/50 group-hover/cardimg:text-teal-600 dark:group-hover/cardimg:text-brand-teal transition-colors">
+                          <span>{hasLiveUrl ? "Live Site" : lang === "ar" ? "معاينة" : "Showcase"}</span>
+                          {hasLiveUrl && <ExternalLink className="w-3 h-3" />}
+                        </span>
+                      </div>
+                    </div>
+                  </>
+                );
 
                 return (
                   <div
@@ -108,55 +158,20 @@ export function WorkView() {
                   >
                     <div>
                       {/* Clickable Image Showcase with Studio Frame (Zero Blur, VIEW Cursor, Aspect 21:10) */}
-                      <a
-                        href={project.liveUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        data-cursor="view"
-                        className="block relative bg-[#060D17] border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden select-none group/cardimg shadow-card transition-all duration-500 group-hover:shadow-glow group-hover:-translate-y-1 mb-6"
-                        title={`${projectTitle} — ${t.work.visitLive}`}
-                      >
-                        {/* Browser Frame Header */}
-                        <div className="h-10 bg-slate-100/90 dark:bg-[#071324] border-b border-slate-200 dark:border-slate-800 flex items-center px-4 gap-2">
-                          <div className="flex gap-1.5">
-                            <div className="w-2.5 h-2.5 rounded-full bg-red-500/80" />
-                            <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
-                            <div className="w-2.5 h-2.5 rounded-full bg-green-500/80" />
-                          </div>
-
-                          <div className="flex-1 text-center">
-                            <div className="inline-flex items-center gap-1.5 px-3 py-0.5 bg-white dark:bg-slate-900 rounded-full text-[10px] font-semibold text-slate-700 dark:text-slate-300 border border-slate-200/80 dark:border-slate-700/60 truncate max-w-[180px] sm:max-w-[260px]">
-                              <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
-                              <span>{cleanDomain}</span>
-                            </div>
-                          </div>
-
-                          <div className="flex items-center gap-1 text-[10px] font-mono font-bold text-teal-700 dark:text-brand-teal bg-teal-50 dark:bg-brand-teal/10 px-2 py-0.5 rounded border border-teal-200 dark:border-brand-teal/20">
-                            <ArrowUpRight className="w-3 h-3" />
-                          </div>
-                        </div>
-
-                        {/* Browser Body / Image (Aspect 21:10 prevents edge cropping!) */}
-                        <div className="relative w-full aspect-[21/10] overflow-hidden bg-[#060D17] flex items-center justify-center">
-                          <Image
-                            src={project.coverImage}
-                            alt={`${projectTitle} Showcase`}
-                            fill
-                            sizes="(max-width: 1024px) 100vw, 50vw"
-                            priority={index < 2}
-                            className="object-contain transition-transform duration-500 ease-out group-hover/cardimg:scale-[1.02]"
-                            unoptimized
-                          />
-
-                          {/* Corner Floating Live Badge */}
-                          <div className="absolute top-3 right-3 pointer-events-none">
-                            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200/90 dark:border-slate-700/80 text-slate-900 dark:text-slate-100 font-bold text-[11px] shadow-subtle group-hover/cardimg:border-brand-teal/50 group-hover/cardimg:text-teal-600 dark:group-hover/cardimg:text-brand-teal transition-colors">
-                              <span>Live Site</span>
-                              <ExternalLink className="w-3 h-3" />
-                            </span>
-                          </div>
-                        </div>
-                      </a>
+                      {hasLiveUrl ? (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          data-cursor="view"
+                          className={frameClasses}
+                          title={`${projectTitle} — ${t.work.visitLive}`}
+                        >
+                          {frameContent}
+                        </a>
+                      ) : (
+                        <div className={frameClasses}>{frameContent}</div>
+                      )}
 
                       {/* Content Details */}
                       <div className="space-y-3.5">
@@ -175,9 +190,13 @@ export function WorkView() {
 
                         {/* Title */}
                         <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-950 dark:text-white group-hover:text-teal-600 dark:group-hover:text-brand-teal transition-colors tracking-tight">
-                          <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                            {projectTitle}
-                          </a>
+                          {hasLiveUrl ? (
+                            <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+                              {projectTitle}
+                            </a>
+                          ) : (
+                            projectTitle
+                          )}
                         </h3>
 
                         {/* Summary / Description */}
@@ -197,15 +216,26 @@ export function WorkView() {
 
                     {/* Direct Live Website Action Button */}
                     <div className="pt-6 mt-6 border-t border-slate-200/80 dark:border-slate-800/60">
-                      <Button
-                        href={project.liveUrl}
-                        external
-                        size="md"
-                        className="w-full gap-2 font-bold justify-center shadow-subtle hover:shadow-md"
-                      >
-                        <span>{t.work.visitLive}</span>
-                        <ExternalLink className="w-4 h-4" />
-                      </Button>
+                      {hasLiveUrl ? (
+                        <Button
+                          href={project.liveUrl}
+                          external
+                          size="md"
+                          className="w-full gap-2 font-bold justify-center shadow-subtle hover:shadow-md"
+                        >
+                          <span>{t.work.visitLive}</span>
+                          <ExternalLink className="w-4 h-4" />
+                        </Button>
+                      ) : (
+                        <Button
+                          href={lang === "ar" ? "/ar/contact" : "/contact"}
+                          size="md"
+                          showArrow
+                          className="w-full gap-2 font-bold justify-center shadow-subtle hover:shadow-md"
+                        >
+                          <span>{lang === "ar" ? "اطلب مشروعاً مشابهاً" : "Request Similar Project"}</span>
+                        </Button>
+                      )}
                     </div>
                   </div>
                 );
